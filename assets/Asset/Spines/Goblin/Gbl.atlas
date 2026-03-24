@@ -1,0 +1,265 @@
+
+Gbl.png
+size: 1826,1529
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+Find
+  rotate: false
+  xy: 1623, 1001
+  size: 189, 182
+  orig: 189, 182
+  offset: 0, 0
+  index: -1
+Gun
+  rotate: true
+  xy: 2, 1185
+  size: 342, 1821
+  orig: 344, 1823
+  offset: 1, 1
+  index: -1
+GunRibbon
+  rotate: true
+  xy: 1138, 233
+  size: 204, 313
+  orig: 206, 315
+  offset: 1, 1
+  index: -1
+HeadScarf
+  rotate: false
+  xy: 581, 4
+  size: 334, 179
+  orig: 336, 181
+  offset: 1, 1
+  index: -1
+Left_Calf
+  rotate: false
+  xy: 959, 269
+  size: 177, 407
+  orig: 177, 407
+  offset: 0, 0
+  index: -1
+Left_Elbowpad
+  rotate: true
+  xy: 1651, 142
+  size: 152, 148
+  orig: 152, 148
+  offset: 0, 0
+  index: -1
+Left_Kneepad
+  rotate: false
+  xy: 1611, 296
+  size: 144, 160
+  orig: 144, 160
+  offset: 0, 0
+  index: -1
+Left_UpHand
+  rotate: false
+  xy: 1357, 640
+  size: 175, 183
+  orig: 177, 185
+  offset: 1, 1
+  index: -1
+Left_arm
+  rotate: true
+  xy: 1107, 6
+  size: 225, 250
+  orig: 227, 252
+  offset: 1, 1
+  index: -1
+Left_ear
+  rotate: false
+  xy: 1606, 833
+  size: 158, 166
+  orig: 160, 168
+  offset: 1, 1
+  index: -1
+Left_forearm
+  rotate: false
+  xy: 1348, 825
+  size: 188, 204
+  orig: 190, 206
+  offset: 1, 1
+  index: -1
+Left_hand
+  rotate: true
+  xy: 1534, 627
+  size: 171, 146
+  orig: 173, 148
+  offset: 1, 1
+  index: -1
+Left_leg
+  rotate: false
+  xy: 1138, 439
+  size: 217, 337
+  orig: 219, 339
+  offset: 1, 1
+  index: -1
+NoseRing
+  rotate: false
+  xy: 1766, 953
+  size: 46, 46
+  orig: 48, 48
+  offset: 1, 1
+  index: -1
+RIght_Calf
+  rotate: false
+  xy: 746, 278
+  size: 211, 398
+  orig: 211, 398
+  offset: 0, 0
+  index: -1
+Right_Elbowpad
+  rotate: false
+  xy: 1495, 130
+  size: 154, 156
+  orig: 154, 157
+  offset: 0, 1
+  index: -1
+Right_Kneepad
+  rotate: true
+  xy: 1453, 288
+  size: 165, 156
+  orig: 165, 156
+  offset: 0, 0
+  index: -1
+Right_UpHand
+  rotate: false
+  xy: 1357, 455
+  size: 175, 183
+  orig: 177, 185
+  offset: 1, 1
+  index: -1
+Right_arm
+  rotate: false
+  xy: 917, 44
+  size: 188, 223
+  orig: 192, 226
+  offset: 2, 2
+  index: -1
+Right_ear
+  rotate: true
+  xy: 1682, 660
+  size: 171, 142
+  orig: 173, 144
+  offset: 1, 1
+  index: -1
+Right_forearm
+  rotate: true
+  xy: 1363, 1031
+  size: 152, 258
+  orig: 155, 261
+  offset: 1, 1
+  index: -1
+Right_hand
+  rotate: true
+  xy: 1682, 503
+  size: 155, 126
+  orig: 159, 128
+  offset: 2, 1
+  index: -1
+Right_leg
+  rotate: true
+  xy: 220, 25
+  size: 158, 359
+  orig: 160, 361
+  offset: 1, 1
+  index: -1
+arrow
+  rotate: false
+  xy: 220, 185
+  size: 608, 25
+  orig: 610, 27
+  offset: 1, 1
+  index: -1
+body
+  rotate: false
+  xy: 727, 678
+  size: 367, 484
+  orig: 369, 486
+  offset: 1, 1
+  index: -1
+bow
+  rotate: false
+  xy: 2, 129
+  size: 216, 1054
+  orig: 218, 1056
+  offset: 1, 1
+  index: -1
+cry
+  rotate: false
+  xy: 746, 219
+  size: 62, 57
+  orig: 62, 57
+  offset: 0, 0
+  index: -1
+eye
+  rotate: true
+  xy: 1538, 800
+  size: 229, 66
+  orig: 231, 68
+  offset: 1, 1
+  index: -1
+general
+  rotate: true
+  xy: 1534, 458
+  size: 167, 146
+  orig: 169, 148
+  offset: 1, 1
+  index: -1
+head
+  rotate: true
+  xy: 339, 212
+  size: 375, 405
+  orig: 377, 407
+  offset: 1, 1
+  index: -1
+line
+  rotate: true
+  xy: 339, 1164
+  size: 19, 1022
+  orig: 19, 1022
+  offset: 0, 0
+  index: -1
+panst
+  rotate: true
+  xy: 1096, 778
+  size: 384, 250
+  orig: 386, 252
+  offset: 1, 1
+  index: -1
+point
+  rotate: true
+  xy: 1359, 14
+  size: 217, 134
+  orig: 219, 136
+  offset: 1, 1
+  index: -1
+pull
+  rotate: false
+  xy: 1495, 20
+  size: 146, 108
+  orig: 148, 110
+  offset: 1, 1
+  index: -1
+ribbon
+  rotate: true
+  xy: 2, 2
+  size: 125, 204
+  orig: 127, 206
+  offset: 1, 1
+  index: -1
+shield
+  rotate: false
+  xy: 339, 589
+  size: 386, 573
+  orig: 390, 576
+  offset: 2, 1
+  index: -1
+stick
+  rotate: false
+  xy: 220, 246
+  size: 117, 937
+  orig: 119, 939
+  offset: 1, 1
+  index: -1

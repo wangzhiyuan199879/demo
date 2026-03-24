@@ -1,0 +1,37 @@
+{
+    "name": "Actor's SkillTable",
+    "description": "角色技能表",
+    "ActorComBatSkillList":[
+        {
+        "type":"Role_Swordman",
+        "attack":[
+            {
+            "animName":"attack1",
+            "hit":[],
+            "combo":[],
+            "end":[]
+            },
+            {
+            "animName":"attack2",
+            "hit":[],
+            "combo":[],
+            "end":[]
+            }
+        ],
+        "skill":[
+            {
+            "animName":"skill1",
+            "hit":[],
+            "combo":[],
+            "end":[]
+            },
+            {
+            "animName":"skill2",
+            "hit":[],
+            "combo":[],
+            "end":[]
+            }
+        ]
+    }
+    ]
+}

@@ -1,0 +1,201 @@
+{
+  "ver": "1.0.8",
+  "importer": "sprite-atlas",
+  "imported": true,
+  "uuid": "524b6fd5-3850-4b3f-83d6-3f316d4627a8",
+  "files": [
+    ".json"
+  ],
+  "subMetas": {
+    "f694d": {
+      "importer": "sprite-frame",
+      "uuid": "524b6fd5-3850-4b3f-83d6-3f316d4627a8@f694d",
+      "displayName": "",
+      "id": "f694d",
+      "name": "Role_Goblin",
+      "userData": {
+        "trimThreshold": 1,
+        "rotated": false,
+        "offsetX": 0,
+        "offsetY": 0,
+        "trimX": 679,
+        "trimY": 1,
+        "width": 200,
+        "height": 345,
+        "rawWidth": 200,
+        "rawHeight": 345,
+        "borderTop": 0,
+        "borderBottom": 0,
+        "borderLeft": 0,
+        "borderRight": 0,
+        "packable": true,
+        "pixelsToUnit": 100,
+        "pivotX": 0.5,
+        "pivotY": 0.5,
+        "meshType": 0,
+        "vertices": {
+          "rawPosition": [],
+          "indexes": [],
+          "uv": [],
+          "nuv": [],
+          "minPos": [],
+          "maxPos": []
+        },
+        "isUuid": true,
+        "imageUuidOrDatabaseUri": "0f38d433-f681-4b29-a4c8-d96b53f43fcc@6c48a",
+        "atlasUuid": "524b6fd5-3850-4b3f-83d6-3f316d4627a8",
+        "trimType": "auto"
+      },
+      "ver": "1.0.12",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "016fa": {
+      "importer": "sprite-frame",
+      "uuid": "524b6fd5-3850-4b3f-83d6-3f316d4627a8@016fa",
+      "displayName": "",
+      "id": "016fa",
+      "name": "Role_Hanli",
+      "userData": {
+        "trimThreshold": 1,
+        "rotated": false,
+        "offsetX": 0,
+        "offsetY": 0,
+        "trimX": 217,
+        "trimY": 1,
+        "width": 254,
+        "height": 481,
+        "rawWidth": 254,
+        "rawHeight": 481,
+        "borderTop": 0,
+        "borderBottom": 0,
+        "borderLeft": 0,
+        "borderRight": 0,
+        "packable": true,
+        "pixelsToUnit": 100,
+        "pivotX": 0.5,
+        "pivotY": 0.5,
+        "meshType": 0,
+        "vertices": {
+          "rawPosition": [],
+          "indexes": [],
+          "uv": [],
+          "nuv": [],
+          "minPos": [],
+          "maxPos": []
+        },
+        "isUuid": true,
+        "imageUuidOrDatabaseUri": "0f38d433-f681-4b29-a4c8-d96b53f43fcc@6c48a",
+        "atlasUuid": "524b6fd5-3850-4b3f-83d6-3f316d4627a8",
+        "trimType": "auto"
+      },
+      "ver": "1.0.12",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "7af96": {
+      "importer": "sprite-frame",
+      "uuid": "524b6fd5-3850-4b3f-83d6-3f316d4627a8@7af96",
+      "displayName": "",
+      "id": "7af96",
+      "name": "Role_Ming",
+      "userData": {
+        "trimThreshold": 1,
+        "rotated": false,
+        "offsetX": 0,
+        "offsetY": 0,
+        "trimX": 473,
+        "trimY": 1,
+        "width": 204,
+        "height": 472,
+        "rawWidth": 204,
+        "rawHeight": 472,
+        "borderTop": 0,
+        "borderBottom": 0,
+        "borderLeft": 0,
+        "borderRight": 0,
+        "packable": true,
+        "pixelsToUnit": 100,
+        "pivotX": 0.5,
+        "pivotY": 0.5,
+        "meshType": 0,
+        "vertices": {
+          "rawPosition": [],
+          "indexes": [],
+          "uv": [],
+          "nuv": [],
+          "minPos": [],
+          "maxPos": []
+        },
+        "isUuid": true,
+        "imageUuidOrDatabaseUri": "0f38d433-f681-4b29-a4c8-d96b53f43fcc@6c48a",
+        "atlasUuid": "524b6fd5-3850-4b3f-83d6-3f316d4627a8",
+        "trimType": "auto"
+      },
+      "ver": "1.0.12",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "caf41": {
+      "importer": "sprite-frame",
+      "uuid": "524b6fd5-3850-4b3f-83d6-3f316d4627a8@caf41",
+      "displayName": "",
+      "id": "caf41",
+      "name": "Role_SwordMan",
+      "userData": {
+        "trimThreshold": 1,
+        "rotated": false,
+        "offsetX": 0,
+        "offsetY": 0,
+        "trimX": 1,
+        "trimY": 1,
+        "width": 214,
+        "height": 483,
+        "rawWidth": 214,
+        "rawHeight": 483,
+        "borderTop": 0,
+        "borderBottom": 0,
+        "borderLeft": 0,
+        "borderRight": 0,
+        "packable": true,
+        "pixelsToUnit": 100,
+        "pivotX": 0.5,
+        "pivotY": 0.5,
+        "meshType": 0,
+        "vertices": {
+          "rawPosition": [],
+          "indexes": [],
+          "uv": [],
+          "nuv": [],
+          "minPos": [],
+          "maxPos": []
+        },
+        "isUuid": true,
+        "imageUuidOrDatabaseUri": "0f38d433-f681-4b29-a4c8-d96b53f43fcc@6c48a",
+        "atlasUuid": "524b6fd5-3850-4b3f-83d6-3f316d4627a8",
+        "trimType": "auto"
+      },
+      "ver": "1.0.12",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "atlasTextureName": "Roles.png",
+    "format": 3,
+    "uuid": "524b6fd5-3850-4b3f-83d6-3f316d4627a8",
+    "textureUuid": "0f38d433-f681-4b29-a4c8-d96b53f43fcc@6c48a"
+  }
+}

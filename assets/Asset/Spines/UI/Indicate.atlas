@@ -1,0 +1,13 @@
+
+Indicate.png
+size: 76,105
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+指示
+  rotate: false
+  xy: 2, 2
+  size: 72, 101
+  orig: 72, 101
+  offset: 0, 0
+  index: -1

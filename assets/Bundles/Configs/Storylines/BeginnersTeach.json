@@ -1,0 +1,115 @@
+{
+  "name": "Beginner's Teach",
+  "description": "初始剧情,新手入门教学",
+  "Actors":["Role_Swordman","Goblin_Lancer","Goblin_Archer","Goblin_Guard","Role_Ming"],
+  "Story":[
+    {
+      "Type": "Animation",
+      "AnimationList": [
+        {"Actor":"Role_Ming","Animation":"Fear"},
+        {"Actor":"Goblin_Lancer","Animation":"Idle"},
+        {"Actor":"Goblin_Guard","Animation":"[Stick]Attack"},
+        {"Actor":"Goblin_Archer","Animation":"Dance"}
+      ],
+      "loop":true
+    },
+    {
+      "Type": "Dialogue",
+      "Owner": "Role_SwordMan",
+      "Content": "咦? 这是哪？ 给我淦到那来了？"
+    },
+    {
+      "Type": "Dialogue",
+      "Owner": "Role_SwordMan",
+      "Content": "前面好像发生了什么事，赶紧过去看看！"
+    },
+    {
+      "Type":"LookAt",
+      "Target":"Role_Ming"
+    },
+    {
+      "Type": "Dialogue",
+      "Owner": "Role_Ming",
+      "Content": "哥布林大哥饶了我吧！"
+    },
+    {
+      "Type": "Dialogue",
+      "Owner": "Role_Ming",
+      "Content": "救命啊！有人来帮帮我吗？"
+    },
+    {
+      "Type": "Dialogue",
+      "Owner": "Role_Goblin",
+      "Content": "嘿嘿嘿,哈哈哈,&*^*&%&^%$#@!@#"
+    },
+    {
+      "Type": "Animation",
+      "AnimationList": [
+        {"Actor":"Goblin_Lancer","Animation":"PointTo"},
+        {"Actor":"Goblin_Guard","Animation":"Discovery"},
+        {"Actor":"Goblin_Archer","Animation":"Discovery"}
+      ],
+      "loop":false
+    },
+    {
+      "Type": "Dialogue",
+      "Owner": "Role_Goblin",
+      "Content": "又有猎物来了，大家上！"
+    },
+    {
+      "Type":"LookAt",
+      "Target":"Role_Swordman"
+    },
+    {  
+      "Type": "Battle",
+      "Entitys": [
+          {
+          "EntityType":"Player",
+          "direction":{"x":1,"y":0},
+          "position":{"x":382,"y":235}
+        },
+        {
+          "EntityType":"Goblin_Lancer",
+          "direction":{"x":-1,"y":0},
+          "position":{"x":1610,"y":250}
+        },
+          {
+          "EntityType":"Goblin_Guard",
+          "direction":{"x":-1,"y":0},
+          "position":{"x":1360,"y":250}
+        },
+        {
+          "EntityType":"Goblin_Archer",
+          "direction":{"x":-1,"y":0},
+          "position":{"x":1465,"y":350}
+        }
+      ]
+    },
+    {
+      "Type": "Dialogue",
+      "Owner": "Role_SwordMan",
+      "Content": "你还好吧？哥布林都被我解决了。"
+    },
+    {
+      "Type": "Animation",
+      "AnimationList": [
+        {"NPC_Ming":"IDle"}
+      ]
+    },
+    {
+      "Type": "Dialogue",
+      "Owner": "Role_Ming",
+      "Content": "谢谢你救了我！我叫小明，我是来往于卡卡城与枫蓝镇之间的邮递员。"
+    },
+    {
+      "Type": "Dialogue",
+      "Owner": "Role_Ming",
+      "Content": "听说你是新来的冒险者？卡卡城的冒险者协会正在招募新人，你可以去那里注册成为正式的冒险者。"
+    },
+    {
+      "Type": "Dialogue",
+      "Owner": "Role_SwordMan",
+      "Content": "好的，我这就去"
+    }
+  ]
+}
